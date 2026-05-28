@@ -145,7 +145,6 @@ body {
             from -90deg,
             #ef7d57 0deg var(--slice),
             #ffd166 var(--slice) calc(var(--slice) * 2)
-            /* #ffff00 var(--slice) calc(var(--slice) * 2)  */
         ),
         repeating-conic-gradient(
             from -90deg,
@@ -190,6 +189,7 @@ body {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+    color: #000;
 }
 .wheel__hub {
     position: absolute;
