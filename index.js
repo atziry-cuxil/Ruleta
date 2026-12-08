@@ -1,4 +1,4 @@
-let jugadores = ['Joscress', 'Chris', 'Abner', 'Error404', 'Jochis']
+let jugadores = ['si', 'no']
 let contenedorChips = document.querySelector('#contenedor-chips')
 let formAgregarJugador = document.querySelector('#agregar-jugador')
 let ruleta = document.querySelector('#wheel')
